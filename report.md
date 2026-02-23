@@ -29,7 +29,7 @@ The goal was to design a clean, modular, and production-ready ML workflow coveri
 ## 2. Project Architecture
 
 The repository was structured in a modular way to separate concerns:
-
+```
 insurance-enrollment-ml/
 │
 ├── data/
@@ -54,7 +54,7 @@ insurance-enrollment-ml/
 ├── report.md
 ├── README.md
 └── .gitignore
-
+```
 
 Key design decisions:
 - Keep preprocessing separate from training
