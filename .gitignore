@@ -15,10 +15,6 @@ mlflow.db
 # Models
 models/*.pkl
 
-# Outputs
-outputs/figures/*.png
-outputs/*.csv
-
 # OS
 .DS_Store
 Thumbs.db
