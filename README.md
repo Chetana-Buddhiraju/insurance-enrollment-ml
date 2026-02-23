@@ -50,7 +50,7 @@ Evaluation Metrics:
 ---
 
 ## Project Structure
-
+```
 insurance-enrollment-ml/
 │
 ├── data/
@@ -75,6 +75,7 @@ insurance-enrollment-ml/
 ├── report.md
 ├── README.md
 └── .gitignore
+```
 
 ## How to Run
 
